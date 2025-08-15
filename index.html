@@ -1,0 +1,308 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Almustapha A Shuaibu — RCHP | jCHEW</title>
+  <meta name="description" content="Personal site for Almustapha A Shuaibu — RCHP and Junior Community Health Extension Worker (jCHEW) at Alma'arif College of Nursing, Midwifery & Health Sciences." />
+  <meta name="theme-color" content="#0ea5e9" />
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #0f172a;
+      --muted: #94a3b8;
+      --text: #e5e7eb;
+      --accent: #38bdf8; /* sky-400 */
+      --accent-2: #7dd3fc; /* sky-300 */
+      --ring: rgba(56, 189, 248, 0.35);
+      --ok: #22c55e;
+      --warn: #f59e0b;
+      --bad: #ef4444;
+      --radius: 18px;
+      --shadow: 0 15px 40px rgba(2,6,23,.35);
+      --shadow-soft: 0 8px 24px rgba(2,6,23,.25);
+      --maxw: 1100px;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+      background: radial-gradient(1200px 800px at 10% -10%, rgba(56,189,248,.15), transparent 60%),
+                  radial-gradient(1200px 800px at 110% -10%, rgba(125,211,252,.12), transparent 60%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent-2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 24px; }/* Header */
+header { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(8px); background: linear-gradient(to bottom, rgba(11,18,32,.85), rgba(11,18,32,.35)); border-bottom: 1px solid rgba(148,163,184,.15); }
+.nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: .2px; }
+.brand-badge { width: 28px; height: 28px; border-radius: 8px; background: linear-gradient(135deg, var(--accent), #34d399); box-shadow: inset 0 0 0 2px rgba(255,255,255,.15); }
+.menu { display: flex; gap: 14px; flex-wrap: wrap; }
+.menu a { padding: 10px 14px; border-radius: 999px; border: 1px solid rgba(148,163,184,.18); background: rgba(15,23,42,.55); box-shadow: var(--shadow-soft); }
+
+/* Hero */
+.hero { display: grid; grid-template-columns: 1fr; align-items: center; gap: 28px; padding: 32px 0 12px; }
+@media (min-width: 900px) { .hero { grid-template-columns: 380px 1fr; padding: 56px 0 20px; gap: 40px; } }
+
+.card { background: linear-gradient(180deg, rgba(30,41,59,.65), rgba(15,23,42,.75)); border: 1px solid rgba(148,163,184,.18); border-radius: var(--radius); box-shadow: var(--shadow); }
+.card-inner { padding: 22px; }
+
+.avatar-wrap { position: relative; display: grid; place-items: center; padding: 26px; }
+.halo { position: absolute; inset: 16px; filter: blur(18px); opacity: .7; animation: breathe 6.5s ease-in-out infinite; transform-origin: center; }
+@keyframes breathe { 0%, 100% { transform: scale(1); opacity: .65; } 50% { transform: scale(1.08); opacity: .9; } }
+
+.title { font-size: clamp(28px, 4vw, 44px); margin: 0 0 8px; letter-spacing: .2px; }
+.subtitle { color: var(--muted); margin: 0 0 18px; font-size: 16px; }
+
+.btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: 12px; border: 1px solid rgba(148,163,184,.18); background: linear-gradient(180deg, rgba(2,132,199,.22), rgba(2,132,199,.12)); color: #e6f9ff; font-weight: 600; text-decoration: none; box-shadow: var(--shadow-soft); transition: transform .15s ease, filter .15s ease, background .3s ease; }
+.btn:hover { transform: translateY(-1px); filter: brightness(1.05); }
+.btn.ghost { background: rgba(15,23,42,.6); }
+.chip { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: 999px; border: 1px solid rgba(148,163,184,.18); background: rgba(15,23,42,.6); font-size: 13px; color: var(--muted); }
+
+/* Sections */
+section { margin: 24px 0; }
+section h2 { margin: 0 0 8px; font-size: 22px; letter-spacing: .3px; }
+.grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 800px) { .grid-2 { grid-template-columns: 1fr 1fr; } .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+.item { padding: 16px; border: 1px solid rgba(148,163,184,.18); border-radius: 14px; background: linear-gradient(180deg, rgba(15,23,42,.6), rgba(2,6,23,.6)); }
+.item h3 { margin: 0 0 6px; font-size: 18px; }
+.muted { color: var(--muted); font-size: 14px; }
+
+.badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: rgba(56,189,248,.16); border: 1px solid rgba(56,189,248,.35); font-size: 12px; color: #c3f0ff; }
+.list { margin: 8px 0 0 0; padding: 0 0 0 16px; }
+
+footer { margin: 40px 0 24px; text-align: center; color: var(--muted); font-size: 13px; }
+
+/* Reveal animation */
+.reveal { opacity: 0; transform: translateY(8px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.show { opacity: 1; transform: translateY(0); }
+
+/* Accessible only-focus outline */
+:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; border-radius: 10px; }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true"></div>
+        <span>Almustapha A Shuaibu</span>
+      </div>
+      <nav class="menu" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>  <main class="wrap">
+    <!-- Hero / Identity -->
+    <section class="hero">
+      <div class="card reveal">
+        <div class="avatar-wrap">
+          <!-- Breathing Halo (animated gradient) -->
+          <svg class="halo" width="320" height="320" viewBox="0 0 320 320" aria-hidden="true">
+            <defs>
+              <radialGradient id="g" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#7dd3fc" stop-opacity="1"/>
+                <stop offset="60%" stop-color="#38bdf8" stop-opacity="0.85"/>
+                <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <circle cx="160" cy="160" r="120" fill="url(#g)" />
+          </svg><!-- Embedded SVG Avatar -->
+      <svg width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Avatar illustration of Almustapha" style="z-index:1">
+        <defs>
+          <linearGradient id="skin" x1="0" x2="1">
+            <stop offset="0%" stop-color="#ffd7b5"/>
+            <stop offset="100%" stop-color="#f5c29f"/>
+          </linearGradient>
+          <linearGradient id="cloth" x1="0" x2="1">
+            <stop offset="0%" stop-color="#0ea5e9"/>
+            <stop offset="100%" stop-color="#22d3ee"/>
+          </linearGradient>
+        </defs>
+        <circle cx="120" cy="120" r="110" fill="#0b132b" stroke="rgba(125,211,252,.35)" stroke-width="2"/>
+        <g transform="translate(60,52)">
+          <circle cx="60" cy="60" r="46" fill="url(#skin)"/>
+          <rect x="10" y="96" width="100" height="70" rx="16" fill="url(#cloth)"/>
+          <circle cx="45" cy="55" r="6" fill="#111827"/>
+          <circle cx="75" cy="55" r="6" fill="#111827"/>
+          <path d="M42 78 Q60 90 78 78" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
+          <path d="M22 38 Q60 20 98 38" fill="#1f2937"/>
+        </g>
+      </svg>
+    </div>
+    <div class="card-inner">
+      <h1 class="title">Almustapha A Shuaibu <span class="badge" title="Registered Community Health Practitioner">RCHP</span></h1>
+      <p class="subtitle">Junior Community Health Extension Worker (jCHEW) • Alma'arif College of Nursing, Midwifery & Health Sciences</p>
+      <div class="btns" role="group" aria-label="Primary actions">
+        <a class="btn" id="emailBtn" href="mailto:almustapha@example.com?subject=Hello%20Almustapha&body=Hello%20Almustapha,%20I%27d%20like%20to%20connect." aria-label="Email Almustapha">✉️ <span>Email</span></a>
+        <a class="btn ghost" href="https://wa.me/2349012863722?text=Hello%20Almustapha" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬 <span>WhatsApp</span></a>
+        <span class="chip" title="Expected graduation">🎓 Expected Graduation: 30 Aug 2025</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="reveal">
+    <div class="item">
+      <h2 id="about">About</h2>
+      <p>
+        I am an aspiring community health practitioner with a passion for preventative care and maternal–child health. At Alma'arif College of Nursing, Midwifery & Health Sciences, I’m building strong clinical foundations while volunteering in outreach programs focused on immunizations and health education.
+      </p>
+      <p>
+        Career Goal: To become a well-rounded RCHP leading community clinics, improving health literacy, and supporting evidence-based interventions across underserved communities.
+      </p>
+    </div>
+
+    <div class="grid grid-2" style="margin-top:16px">
+      <div class="item">
+        <h2 id="education">Education</h2>
+        <h3>Alma'arif College of Nursing, Midwifery & Health Sciences</h3>
+        <p class="muted">Junior Community Health Extension Workers (jCHEW) • <strong>2023–2025</strong></p>
+        <ul class="list">
+          <li>Relevant modules: Primary Health Care, Reproductive & Child Health, Disease Surveillance, Health Promotion.</li>
+          <li>Student mentor: peer-led tutorials in anatomy & physiology.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <h2 id="achievements">Academic Achievements</h2>
+        <ul class="list">
+          <li>Certificate of Merit — Community Health Education Demo (2024).</li>
+          <li>Top 10% in Epidemiology & Biostatistics (2024).</li>
+          <li>First Aid & Basic Life Support practical distinction (2024).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Portfolio -->
+<section class="reveal">
+  <div class="item">
+    <h2 id="portfolio">Portfolio — Highlights</h2>
+    <div class="grid grid-3" style="margin-top:10px">
+      <article class="item">
+        <h3>Household TB Screening Pilot</h3>
+        <p class="muted">Jan–Mar 2025 • Research Project</p>
+        <p>Co-led a pilot screening of 120 households using a symptom checklist and referral pathway; improved early detection by 18% compared to baseline month.</p>
+      </article>
+      <article class="item">
+        <h3>Maternal Health Education Series</h3>
+        <p class="muted">Sep–Nov 2024 • Outreach</p>
+        <p>Designed and delivered 6 health talks on ANC, nutrition, and newborn care; reached 250+ attendees across two primary health centers.</p>
+      </article>
+      <article class="item">
+        <h3>Immunization Data Quality Review</h3>
+        <p class="muted">May 2024 • Quality Improvement</p>
+        <p>Audited tally sheets vs. registers; reduced documentation errors by 30% through a simple color-coded checklist and on-site coaching.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Experience & Volunteering -->
+<section class="reveal">
+  <div class="grid grid-2">
+    <div class="item">
+      <h2 id="experience">Practical Experience</h2>
+      <ul class="list">
+        <li><strong>Clinical Rotation — Primary Health Centre, Gwale</strong> (Mar–May 2025): Vital signs, triage, immunization support, ANC clinic assistance, health education.</li>
+        <li><strong>Community Posting — School Health</strong> (Nov–Dec 2024): Vision screening, deworming campaign, hygiene promotion to 400+ pupils.</li>
+        <li><strong>Outpatient Clinic Assistant</strong> (Jun–Aug 2024): Patient intake, growth monitoring, vitamin A supplementation days.</li>
+      </ul>
+    </div>
+    <div class="item">
+      <h2>Volunteer Work</h2>
+      <ul class="list">
+        <li><strong>Health Educator</strong> — Safe Mothers Initiative (2024): Facilitated group sessions on danger signs in pregnancy.</li>
+        <li><strong>Community Mobilizer</strong> — Polio Campaign (2024): Door-to-door sensitization and microplanning support.</li>
+      </ul>
+      <h3 style="margin-top:12px">Certifications</h3>
+      <ul class="list">
+        <li>Basic Life Support (BLS) — 2024</li>
+        <li>First Aid — 2024</li>
+        <li>Data Protection & Patient Confidentiality (HIPAA-equivalent awareness) — 2024</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Contact / Meta -->
+<section class="reveal" id="contact">
+  <div class="card">
+    <div class="card-inner">
+      <h2>Get in touch</h2>
+      <p class="muted">Prefer WhatsApp? Use the button below. Email can be set to your preferred address—see the note in code comments.</p>
+      <div class="btns" style="margin-top:8px">
+        <a class="btn" href="https://wa.me/2349012863722?text=Hello%20Almustapha" target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a class="btn ghost" id="emailBtn2" href="mailto:almustapha@example.com?subject=Hello%20Almustapha">✉️ Email</a>
+      </div>
+      <div style="margin-top:14px" class="muted">
+        <strong>Note:</strong> Replace <code>almustapha@example.com</code> in the HTML with the real address when available.
+      </div>
+    </div>
+  </div>
+</section>
+
+  </main>  <footer>
+    <div class="wrap">
+      © <span id="year"></span> Almustapha A Shuaibu • RCHP • jCHEW • Built with love and good hygiene practices 🫶
+    </div>
+  </footer>  <script>
+    // Accessibility & polish
+    document.addEventListener('DOMContentLoaded', () => {
+      // Current year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Smooth scroll for in-page anchors
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        a.addEventListener('click', e => {
+          const id = a.getAttribute('href').slice(1);
+          const el = document.getElementById(id);
+          if (el) {
+            e.preventDefault();
+            el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      });
+
+      // Reveal on scroll
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) entry.target.classList.add('show');
+        })
+      }, { threshold: 0.1 });
+      document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+      // Fallback for users without a mail client configured
+      function ensureMailto(btnId){
+        const btn = document.getElementById(btnId);
+        if (!btn) return;
+        btn.addEventListener('click', (e) => {
+          const href = e.currentTarget.getAttribute('href');
+          // If no recipient set, prompt user (kept simple, no external libs)
+          if (href && href.startsWith('mailto:') && href === 'mailto:') {
+            const to = prompt('Enter recipient email address for Almustapha:');
+            if (to) e.currentTarget.setAttribute('href', `mailto:${to}?subject=Hello%20Almustapha`);
+          }
+        });
+      }
+      ensureMailto('emailBtn');
+      ensureMailto('emailBtn2');
+    });
+  </script>  <!--
+    IMPLEMENTATION NOTES
+    - Email Button: Currently uses a placeholder address (almustapha@example.com). Replace with the real email when known.
+    - WhatsApp Button: Uses wa.me/2349012863722 derived from +234 901 286 3722.
+    - All CSS & JS embedded; no external dependencies, fully standalone.
+    - Avatar & halo are inline SVG. The halo has a gentle breathing animation via CSS @keyframes.
+  --></body>
+</html>
